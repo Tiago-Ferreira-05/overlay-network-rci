@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="Five-node network before and after the link between nodes 20 and 40 is removed. The route from 10 to 40 changes from two hops through 20 to three hops through 30 and 50.">
+<rect width="760" height="300" fill="#ffffff"/>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#1c2530}.h{font-size:17px;font-weight:600}.s{font-size:15px;fill:#4a5663}.n{font-size:16px;font-weight:600;text-anchor:middle}.e{stroke:#a7b0ba;stroke-width:2}.r{stroke:#0b6e8f;stroke-width:5;stroke-linecap:round}.c{fill:#fff;stroke:#1c2530;stroke-width:1.6}</style>
+<g id="a">
+<text class="h" x="30" y="34">Before</text><text class="s" x="30" y="56">10 reaches 40 in 2 hops</text>
+<path class="e" fill="none" d="M60 170L120 250L240 250L320 170"/>
+<path class="r" fill="none" d="M60 170L190 100L320 170"/>
+<circle class="c" cx="60" cy="170" r="21"/><circle class="c" cx="190" cy="100" r="21"/><circle class="c" cx="120" cy="250" r="21"/><circle class="c" cx="240" cy="250" r="21"/><circle class="c" cx="320" cy="170" r="21"/>
+<text class="n" x="60" y="176">10</text><text class="n" x="190" y="106">20</text><text class="n" x="120" y="256">30</text><text class="n" x="240" y="256">50</text><text class="n" x="320" y="176">40</text>
+</g>
+<g transform="translate(390 0)">
+<text class="h" x="30" y="34">After the link 20-40 is removed</text><text class="s" x="30" y="56">10 reaches 40 in 3 hops</text>
+<path class="e" d="M60 170L190 100"/><path stroke="#b3372b" stroke-width="2" stroke-dasharray="6 6" d="M190 100L320 170"/>
+<path stroke="#b3372b" stroke-width="3" d="M248 128l14 14m0-14l-14 14"/>
+<path class="r" fill="none" d="M60 170L120 250L240 250L320 170"/>
+<circle class="c" cx="60" cy="170" r="21"/><circle class="c" cx="190" cy="100" r="21"/><circle class="c" cx="120" cy="250" r="21"/><circle class="c" cx="240" cy="250" r="21"/><circle class="c" cx="320" cy="170" r="21"/>
+<text class="n" x="60" y="176">10</text><text class="n" x="190" y="106">20</text><text class="n" x="120" y="256">30</text><text class="n" x="240" y="256">50</text><text class="n" x="320" y="176">40</text>
+</g></svg>
